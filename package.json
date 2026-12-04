@@ -1,0 +1,14 @@
+{
+  "name": "@emayler/cli",
+  "version": "0.1.0",
+  "description": "Manage Emayler domains, mailboxes, and email from the terminal",
+  "type": "module",
+  "bin": { "emayler": "bin/emayler.mjs" },
+  "files": ["bin"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/3li-jpg/emayler-cli.git" },
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" },
+  "publishConfig": { "access": "public" },
+  "homepage": "https://emayler.com"
+}
