@@ -7,9 +7,11 @@ Manage Emayler domains and mailboxes, inspect your organisation, and read mail f
 Use Node.js 22 or later.
 
 ```sh
-npm install -g https://github.com/3li-jpg/emayler-cli/releases/download/v0.1.0/emayler-cli-0.1.0.tgz
+npm install -g @emayler/cli
 emayler --help
 ```
+
+The [website guide](https://emayler.com/docs/cli) covers domain setup and mail commands. The [GitHub release](https://github.com/3li-jpg/emayler-cli/releases/tag/v0.1.0) also includes the installable tarball.
 
 If you cloned the repository, you can also run this from the directory containing `package.json`:
 
