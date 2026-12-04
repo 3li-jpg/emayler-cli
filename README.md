@@ -2,9 +2,16 @@
 
 Manage Emayler domains and mailboxes, inspect your organisation, and read mail from a terminal. The CLI can save a draft for review in the web inbox. Sending email happens in Emayler.
 
-## Install from this checkout
+## Install
 
-Use Node.js 22 or later. Run this from the directory containing the CLI's `package.json`:
+Use Node.js 22 or later.
+
+```sh
+npm install -g https://github.com/3li-jpg/emayler-cli/releases/download/v0.1.0/emayler-cli-0.1.0.tgz
+emayler --help
+```
+
+If you cloned the repository, you can also run this from the directory containing `package.json`:
 
 ```sh
 npm install -g .
